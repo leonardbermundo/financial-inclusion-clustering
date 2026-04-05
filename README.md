@@ -49,7 +49,7 @@ The dataset contains demographic and financial-related attributes, including:
 ## 🏆 Results
 
 - Identified distinct population segments based on financial access  
-- Highlighted groups with limited access to financial services  
+- Highlighted groups with limited access to financial services
 
 ---
 
@@ -71,10 +71,24 @@ The dataset contains demographic and financial-related attributes, including:
 
 ## 📊 Visualizations
 
+### Elbow Method
+
+I performed iteration by running K-Modes multiple times for different numbers of clusters (k = 1–10) to compute cost values for the Elbow Method.
+
+I chose **k = 4** as this provides better differentiation between clusters.
+
+<img width="590" height="290" alt="image" src="https://github.com/user-attachments/assets/e236d8cf-6adf-487a-aa5c-460b826e738a" />
+
+### Cluster Result
+
+<img width="857" height="385" alt="Screenshot 2026-04-06 at 12 58 47 AM" src="https://github.com/user-attachments/assets/a56eb581-b065-4cd0-be9d-6697bb8a31ec" />
+
 ### Cluster Distribution
-![Cluster Distribution](docs/images/cluster_distribution.png)
 
----
+<img width="590" height="390" alt="image" src="https://github.com/user-attachments/assets/261caa07-d713-4f2d-ba2c-889929b03d02" />
 
-## 📁 Project Structure
+<img width="592" height="529" alt="image" src="https://github.com/user-attachments/assets/c17a207b-587e-476f-bf94-dbbeef794b3f" />
+
+
+
 
